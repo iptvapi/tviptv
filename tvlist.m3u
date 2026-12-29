@@ -1,41 +1,5 @@
 #EXTM3U
 #EXTINF:-1 group-title="央视频道,#genre#" ,CCTV1
-http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227262/1.m3u8
-#EXTINF:-1 group-title="央视频道,#genre#" ,CCTV2
-http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226569/1.m3u8
-#EXTINF:-1 group-title="央视频道,#genre#" ,CCTV3
-http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226614/1.m3u8
-#EXTINF:-1 group-title="央视频道,#genre#" ,CCTV4
-http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227235/1.m3u8
-#EXTINF:-1 group-title="央视频道,#genre#" ,CCTV5
-http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226635/1.m3u8
-#EXTINF:-1 group-title="央视频道,#genre#" ,CCTV5+
-http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226609/1.m3u8
-#EXTINF:-1 group-title="央视频道,#genre#" ,CCTV6
-http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227237/1.m3u8
-#EXTINF:-1 group-title="央视频道,#genre#" ,CCTV7
-http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226678/1.m3u8
-#EXTINF:-1 group-title="央视频道,#genre#" ,CCTV8
-http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227264/1.m3u8
-#EXTINF:-1 group-title="央视频道,#genre#" ,CCTV9
-http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226726/1.m3u8
-#EXTINF:-1 group-title="央视频道,#genre#" ,CCTV10
-http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226528/1.m3u8
-#EXTINF:-1 group-title="央视频道,#genre#" ,CCTV11
-http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226546/1.m3u8
-#EXTINF:-1 group-title="央视频道,#genre#" ,CCTV12
-http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226560/1.m3u8
-#EXTINF:-1 group-title="央视频道,#genre#" ,CCTV13
-http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226543/1.m3u8
-#EXTINF:-1 group-title="央视频道,#genre#" ,CCTV14
-http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226572/1.m3u8
-#EXTINF:-1 group-title="央视频道,#genre#" ,CCTV15
-http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226590/1.m3u8
-#EXTINF:-1 group-title="央视频道,#genre#" ,CCTV16
-http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227532/1.m3u8
-#EXTINF:-1 group-title="央视频道,#genre#" ,CCTV17
-http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226630/1.m3u8
-#EXTINF:-1 group-title="央视频道,#genre#" ,CCTV1
 http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227262/index.m3u8
 #EXTINF:-1 group-title="央视频道,#genre#" ,CCTV2
 http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227165/index.m3u8
@@ -71,149 +35,81 @@ http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227175/index.m3u8
 http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227532/index.m3u8
 #EXTINF:-1 group-title="央视频道,#genre#" ,CCTV17
 http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227188/index.m3u8
-#EXTINF:-1 group-title="卫视频道,#genre#" ,北京卫视
-http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226519/1.m3u8
-#EXTINF:-1 group-title="卫视频道,#genre#" ,河南卫视
-http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226639/1.m3u8
-#EXTINF:-1 group-title="卫视频道,#genre#" ,江苏卫视
-http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226722/1.m3u8
-#EXTINF:-1 group-title="卫视频道,#genre#" ,浙江卫视
-http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226682/1.m3u8
-#EXTINF:-1 group-title="卫视频道,#genre#" ,东方卫视
-http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226681/1.m3u8
-#EXTINF:-1 group-title="卫视频道,#genre#" ,天津卫视
-http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226621/1.m3u8
-#EXTINF:-1 group-title="卫视频道,#genre#" ,山东卫视
-http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226564/1.m3u8
-#EXTINF:-1 group-title="卫视频道,#genre#" ,安徽卫视
-http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226578/1.m3u8
-#EXTINF:-1 group-title="卫视频道,#genre#" ,深圳卫视
-http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226700/1.m3u8
-#EXTINF:-1 group-title="卫视频道,#genre#" ,江西卫视
-http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226594/1.m3u8
-#EXTINF:-1 group-title="卫视频道,#genre#" ,湖南卫视
-http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226659/1.m3u8
-#EXTINF:-1 group-title="卫视频道,#genre#" ,湖北卫视
-http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226579/1.m3u8
-#EXTINF:-1 group-title="卫视频道,#genre#" ,四川卫视
-http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226573/1.m3u8
-#EXTINF:-1 group-title="卫视频道,#genre#" ,云南卫视
-http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226660/1.m3u8
-#EXTINF:-1 group-title="卫视频道,#genre#" ,贵州卫视
-http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226632/1.m3u8
-#EXTINF:-1 group-title="卫视频道,#genre#" ,辽宁卫视
-http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226586/1.m3u8
-#EXTINF:-1 group-title="卫视频道,#genre#" ,东南卫视
-http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226720/1.m3u8
-#EXTINF:-1 group-title="卫视频道,#genre#" ,重庆卫视
-http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226676/1.m3u8
-#EXTINF:-1 group-title="卫视频道,#genre#" ,广东卫视
-http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226525/1.m3u8
-#EXTINF:-1 group-title="卫视频道,#genre#" ,广西卫视
-http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226540/1.m3u8
-#EXTINF:-1 group-title="卫视频道,#genre#" ,河北卫视
-http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226611/1.m3u8
-#EXTINF:-1 group-title="卫视频道,#genre#" ,海南卫视
-http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226562/1.m3u8
-#EXTINF:-1 group-title="卫视频道,#genre#" ,吉林卫视
-http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226684/1.m3u8
-#EXTINF:-1 group-title="卫视频道,#genre#" ,山西卫视
-http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226552/1.m3u8
-#EXTINF:-1 group-title="卫视频道,#genre#" ,陕西卫视
-http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226591/1.m3u8
-#EXTINF:-1 group-title="卫视频道,#genre#" ,甘肃卫视
-http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226547/1.m3u8
-#EXTINF:-1 group-title="卫视频道,#genre#" ,宁夏卫视
-http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226710/1.m3u8
-#EXTINF:-1 group-title="卫视频道,#genre#" ,青海卫视
-http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226584/1.m3u8
-#EXTINF:-1 group-title="卫视频道,#genre#" ,西藏卫视
-http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226669/1.m3u8
-#EXTINF:-1 group-title="卫视频道,#genre#" ,新疆卫视
-http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226657/1.m3u8
-#EXTINF:-1 group-title="卫视频道,#genre#" ,延边卫视
-http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227253/1.m3u8
-#EXTINF:-1 group-title="卫视频道,#genre#" ,康巴卫视
-http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227259/1.m3u8
-#EXTINF:-1 group-title="卫视频道,#genre#" ,黑龙江卫视
-http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226533/1.m3u8
-#EXTINF:-1 group-title="卫视频道,#genre#" ,内蒙古卫视
-http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226517/1.m3u8
-#EXTINF:-1 group-title="卫视频道,#genre#" ,河南卫视
+#EXTINF:-1 group-title="省级卫视,#genre#" ,河南卫视
 http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226526/index.m3u8
-#EXTINF:-1 group-title="卫视频道,#genre#" ,兵团卫视
+#EXTINF:-1 group-title="省级卫视,#genre#" ,兵团卫视
 http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227402/index.m3u8
-#EXTINF:-1 group-title="卫视频道,#genre#" ,西藏卫视
+#EXTINF:-1 group-title="省级卫视,#genre#" ,西藏卫视
 http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227218/index.m3u8
-#EXTINF:-1 group-title="卫视频道,#genre#" ,新疆卫视
+#EXTINF:-1 group-title="省级卫视,#genre#" ,新疆卫视
 http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227193/index.m3u8
-#EXTINF:-1 group-title="卫视频道,#genre#" ,青海卫视
+#EXTINF:-1 group-title="省级卫视,#genre#" ,青海卫视
 http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227189/index.m3u8
-#EXTINF:-1 group-title="卫视频道,#genre#" ,广西卫视
+#EXTINF:-1 group-title="省级卫视,#genre#" ,广西卫视
 http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227242/index.m3u8
-#EXTINF:-1 group-title="卫视频道,#genre#" ,海南卫视
+#EXTINF:-1 group-title="省级卫视,#genre#" ,海南卫视
 http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226562/index.m3u8
-#EXTINF:-1 group-title="卫视频道,#genre#" ,宁夏卫视
+#EXTINF:-1 group-title="省级卫视,#genre#" ,宁夏卫视
 http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227187/index.m3u8
-#EXTINF:-1 group-title="卫视频道,#genre#" ,山西卫视
+#EXTINF:-1 group-title="省级卫视,#genre#" ,山西卫视
 http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227191/index.m3u8
-#EXTINF:-1 group-title="卫视频道,#genre#" ,重庆卫视
+#EXTINF:-1 group-title="省级卫视,#genre#" ,重庆卫视
 http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227220/index.m3u8
-#EXTINF:-1 group-title="卫视频道,#genre#" ,天津卫视
+#EXTINF:-1 group-title="省级卫视,#genre#" ,天津卫视
 http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227209/index.m3u8
-#EXTINF:-1 group-title="卫视频道,#genre#" ,东南卫视
+#EXTINF:-1 group-title="省级卫视,#genre#" ,东南卫视
 http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227195/index.m3u8
-#EXTINF:-1 group-title="卫视频道,#genre#" ,湖北卫视
+#EXTINF:-1 group-title="省级卫视,#genre#" ,湖北卫视
 http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227238/index.m3u8
-#EXTINF:-1 group-title="卫视频道,#genre#" ,吉林卫视
+#EXTINF:-1 group-title="省级卫视,#genre#" ,吉林卫视
 http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227240/index.m3u8
-#EXTINF:-1 group-title="卫视频道,#genre#" ,深圳卫视
+#EXTINF:-1 group-title="省级卫视,#genre#" ,深圳卫视
 http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227428/index.m3u8
-#EXTINF:-1 group-title="卫视频道,#genre#" ,云南卫视
+#EXTINF:-1 group-title="省级卫视,#genre#" ,云南卫视
 http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227211/index.m3u8
-#EXTINF:-1 group-title="卫视频道,#genre#" ,江西卫视
+#EXTINF:-1 group-title="省级卫视,#genre#" ,江西卫视
 http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227226/index.m3u8
-#EXTINF:-1 group-title="卫视频道,#genre#" ,四川卫视
+#EXTINF:-1 group-title="省级卫视,#genre#" ,四川卫视
 http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227197/index.m3u8
-#EXTINF:-1 group-title="卫视频道,#genre#" ,湖南卫视
+#EXTINF:-1 group-title="省级卫视,#genre#" ,湖南卫视
 http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227205/index.m3u8
-#EXTINF:-1 group-title="卫视频道,#genre#" ,浙江卫视
+#EXTINF:-1 group-title="省级卫视,#genre#" ,浙江卫视
 http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227202/index.m3u8
-#EXTINF:-1 group-title="卫视频道,#genre#" ,东方卫视
+#EXTINF:-1 group-title="省级卫视,#genre#" ,东方卫视
 http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227199/index.m3u8
-#EXTINF:-1 group-title="卫视频道,#genre#" ,江苏卫视
+#EXTINF:-1 group-title="省级卫视,#genre#" ,江苏卫视
 http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227228/index.m3u8
-#EXTINF:-1 group-title="卫视频道,#genre#" ,北京卫视
+#EXTINF:-1 group-title="省级卫视,#genre#" ,北京卫视
 http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226519/index.m3u8
-#EXTINF:-1 group-title="卫视频道,#genre#" ,广东卫视
+#EXTINF:-1 group-title="省级卫视,#genre#" ,广东卫视
 http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227415/index.m3u8
-#EXTINF:-1 group-title="卫视频道,#genre#" ,安徽卫视
+#EXTINF:-1 group-title="省级卫视,#genre#" ,安徽卫视
 http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227230/index.m3u8
-#EXTINF:-1 group-title="卫视频道,#genre#" ,山东卫视
+#EXTINF:-1 group-title="省级卫视,#genre#" ,山东卫视
 http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227234/index.m3u8
-#EXTINF:-1 group-title="卫视频道,#genre#" ,辽宁卫视
+#EXTINF:-1 group-title="省级卫视,#genre#" ,辽宁卫视
 http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227236/index.m3u8
-#EXTINF:-1 group-title="卫视频道,#genre#" ,陕西卫视
+#EXTINF:-1 group-title="省级卫视,#genre#" ,陕西卫视
 http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227216/index.m3u8
-#EXTINF:-1 group-title="卫视频道,#genre#" ,安多卫视
+#EXTINF:-1 group-title="省级卫视,#genre#" ,安多卫视
 http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225659/index.m3u8
-#EXTINF:-1 group-title="卫视频道,#genre#" ,贵州卫视
+#EXTINF:-1 group-title="省级卫视,#genre#" ,贵州卫视
 http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227224/index.m3u8
-#EXTINF:-1 group-title="卫视频道,#genre#" ,河北卫视
+#EXTINF:-1 group-title="省级卫视,#genre#" ,河北卫视
 http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227222/index.m3u8
-#EXTINF:-1 group-title="卫视频道,#genre#" ,康巴卫视
+#EXTINF:-1 group-title="省级卫视,#genre#" ,康巴卫视
 http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227259/index.m3u8
-#EXTINF:-1 group-title="卫视频道,#genre#" ,延边卫视
+#EXTINF:-1 group-title="省级卫视,#genre#" ,延边卫视
 http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227253/index.m3u8
-#EXTINF:-1 group-title="卫视频道,#genre#" ,三沙卫视
+#EXTINF:-1 group-title="省级卫视,#genre#" ,三沙卫视
 http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227404/index.m3u8
-#EXTINF:-1 group-title="卫视频道,#genre#" ,厦门卫视
+#EXTINF:-1 group-title="省级卫视,#genre#" ,厦门卫视
 http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227375/index.m3u8
-#EXTINF:-1 group-title="卫视频道,#genre#" ,黑龙江卫视
+#EXTINF:-1 group-title="省级卫视,#genre#" ,黑龙江卫视
 http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227207/index.m3u8
-#EXTINF:-1 group-title="卫视频道,#genre#" ,内蒙古卫视
+#EXTINF:-1 group-title="省级卫视,#genre#" ,内蒙古卫视
 http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227185/index.m3u8
-#EXTINF:-1 group-title="卫视频道,#genre#" ,山东教育卫视
+#EXTINF:-1 group-title="省级卫视,#genre#" ,山东教育卫视
 http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227214/index.m3u8
 #EXTINF:-1 group-title="央视特色,#genre#" ,CCTV风云音乐
 http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227504/index.m3u8
@@ -245,34 +141,6 @@ http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227498/index.m3u8
 http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227500/index.m3u8
 #EXTINF:-1 group-title="家庭影院,#genre#" ,CCTV怀旧剧场
 http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227502/index.m3u8
-#EXTINF:-1 group-title="河南频道,#genre#" ,河南卫视
-http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226639/1.m3u8
-#EXTINF:-1 group-title="河南频道,#genre#" ,河南都市
-http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227241/1.m3u8
-#EXTINF:-1 group-title="河南频道,#genre#" ,河南民生
-http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227268/1.m3u8
-#EXTINF:-1 group-title="河南频道,#genre#" ,河南法治
-http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226724/1.m3u8
-#EXTINF:-1 group-title="河南频道,#genre#" ,河南电视剧
-http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226521/1.m3u8
-#EXTINF:-1 group-title="河南频道,#genre#" ,河南公共
-http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227243/1.m3u8
-#EXTINF:-1 group-title="河南频道,#genre#" ,河南乡村
-http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226576/1.m3u8
-#EXTINF:-1 group-title="河南频道,#genre#" ,河南新闻
-http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226544/1.m3u8
-#EXTINF:-1 group-title="河南频道,#genre#" ,欢腾购物
-http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226535/1.m3u8
-#EXTINF:-1 group-title="河南频道,#genre#" ,移动电视
-http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226871/1.m3u8
-#EXTINF:-1 group-title="河南频道,#genre#" ,梨园频道
-http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226438/1.m3u8
-#EXTINF:-1 group-title="河南频道,#genre#" ,武术世界
-http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226440/1.m3u8
-#EXTINF:-1 group-title="河南频道,#genre#" ,文物宝库
-http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226447/1.m3u8
-#EXTINF:-1 group-title="河南频道,#genre#" ,健康河南
-http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227110/1.m3u8
 #EXTINF:-1 group-title="河南频道,#genre#" ,河南卫视
 http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226526/index.m3u8
 #EXTINF:-1 group-title="河南频道,#genre#" ,河南都市
@@ -337,8 +205,6 @@ http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227546/index.m3u8
 http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227552/index.m3u8
 #EXTINF:-1 group-title="4K超高清,#genre#" ,多彩文体4K
 http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226704/index.m3u8
-#EXTINF:-1 group-title="4K超高清,#genre#" ,多彩文体4K
-http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226704/1.m3u8
 #EXTINF:-1 group-title="地方频道,#genre#" ,郑州新闻频道
 http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226618/index.m3u8
 #EXTINF:-1 group-title="地方频道,#genre#" ,郑州商都频道
@@ -555,20 +421,6 @@ http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227396/index.m3u8
 http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227403/index.m3u8
 #EXTINF:-1 group-title="地方频道,#genre#" ,淮滨综合
 http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227070/index.m3u8
-#EXTINF:-1 group-title="地方频道,#genre#" ,南阳综合
-http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226671/1.m3u8
-#EXTINF:-1 group-title="地方频道,#genre#" ,南阳公共
-http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226575/1.m3u8
-#EXTINF:-1 group-title="地方频道,#genre#" ,南阳科教
-http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226620/1.m3u8
-#EXTINF:-1 group-title="地方频道,#genre#" ,唐河电视台
-http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227063/1.m3u8
-#EXTINF:-1 group-title="地方频道,#genre#" ,淅川电视台
-http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226631/1.m3u8
-#EXTINF:-1 group-title="地方频道,#genre#" ,方城电视台
-http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227254/1.m3u8
-#EXTINF:-1 group-title="地方频道,#genre#" ,新闻综合
-http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226534/1.m3u8
 #EXTINF:-1 group-title="全部频道,#genre#" ,纪实科教
 http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227408/index.m3u8
 #EXTINF:-1 group-title="全部频道,#genre#" ,法治天地
@@ -637,57 +489,3 @@ http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227365/index.m3u8
 http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227390/index.m3u8
 #EXTINF:-1 group-title="全部频道,#genre#" ,CGTN阿拉伯语
 http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227392/index.m3u8
-#EXTINF:-1 group-title="全部频道,#genre#" ,CGTN
-http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226587/1.m3u8
-#EXTINF:-1 group-title="全部频道,#genre#" ,中国教育1台
-http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226592/1.m3u8
-#EXTINF:-1 group-title="全部频道,#genre#" ,中国教育2台
-http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227194/1.m3u8
-#EXTINF:-1 group-title="全部频道,#genre#" ,中国教育4台
-http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227200/1.m3u8
-#EXTINF:-1 group-title="全部频道,#genre#" ,金鹰卡通
-http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226624/1.m3u8
-#EXTINF:-1 group-title="全部频道,#genre#" ,卡酷少儿
-http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226640/1.m3u8
-#EXTINF:-1 group-title="全部频道,#genre#" ,优漫卡通
-http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226606/1.m3u8
-#EXTINF:-1 group-title="全部频道,#genre#" ,动漫秀场
-http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226608/1.m3u8
-#EXTINF:-1 group-title="全部频道,#genre#" ,嘉佳卡通
-http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226601/1.m3u8
-#EXTINF:-1 group-title="全部频道,#genre#" ,乐游
-http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226536/1.m3u8
-#EXTINF:-1 group-title="全部频道,#genre#" ,东方财经
-http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226583/1.m3u8
-#EXTINF:-1 group-title="全部频道,#genre#" ,都市剧场
-http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226694/1.m3u8
-#EXTINF:-1 group-title="全部频道,#genre#" ,法治天地
-http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226655/1.m3u8
-#EXTINF:-1 group-title="全部频道,#genre#" ,财富天下
-http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226696/1.m3u8
-#EXTINF:-1 group-title="全部频道,#genre#" ,汽摩
-http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226558/1.m3u8
-#EXTINF:-1 group-title="全部频道,#genre#" ,生活时尚
-http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226570/1.m3u8
-#EXTINF:-1 group-title="全部频道,#genre#" ,游戏风云
-http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226548/1.m3u8
-#EXTINF:-1 group-title="全部频道,#genre#" ,中国天气
-http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226647/1.m3u8
-#EXTINF:-1 group-title="全部频道,#genre#" ,金色学堂
-http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226545/1.m3u8
-#EXTINF:-1 group-title="全部频道,#genre#" ,金鹰纪实
-http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226668/1.m3u8
-#EXTINF:-1 group-title="全部频道,#genre#" ,快乐垂钓
-http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226670/1.m3u8
-#EXTINF:-1 group-title="全部频道,#genre#" ,书画频道
-http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226698/1.m3u8
-#EXTINF:-1 group-title="全部频道,#genre#" ,国学频道
-http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226629/1.m3u8
-#EXTINF:-1 group-title="全部频道,#genre#" ,中学生
-http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226666/1.m3u8
-#EXTINF:-1 group-title="全部频道,#genre#" ,老故事
-http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226654/1.m3u8
-#EXTINF:-1 group-title="全部频道,#genre#" ,发现之旅
-http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226679/1.m3u8
-#EXTINF:-1 group-title="全部频道,#genre#" ,环球旅游
-http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226610/1.m3u8
