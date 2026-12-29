@@ -1,0 +1,693 @@
+#EXTM3U x-tvg-url="https://epg.v1.mk/fy.xml"
+#EXTINF:-1,tvg-id="CCTV1" tvg-name="CCTV1" tvg-logo="https://epg.v1.mk/logo/CCTV1.png" group-title="央视",CCTV1
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227262/1.m3u8
+#EXTINF:-1,tvg-id="cctv2" tvg-name="cctv2" tvg-logo="https://epg.v1.mk/logo/cctv2.png" group-title="央视",CCTV2
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226569/1.m3u8
+#EXTINF:-1,tvg-id="cctv3" tvg-name="cctv3" tvg-logo="https://epg.v1.mk/logo/cctv3.png" group-title="央视",CCTV3
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226614/1.m3u8
+#EXTINF:-1,tvg-id="cctv4" tvg-name="cctv4" tvg-logo="https://epg.v1.mk/logo/cctv4.png" group-title="央视",CCTV4
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227235/1.m3u8
+#EXTINF:-1,tvg-id="cctv5" tvg-name="cctv5" tvg-logo="https://epg.v1.mk/logo/cctv5.png" group-title="央视",CCTV5
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226635/1.m3u8
+#EXTINF:-1,tvg-id="cctv5+" tvg-name="cctv5+" tvg-logo="https://epg.v1.mk/logo/cctv5+.png" group-title="央视",CCTV5+
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226609/1.m3u8
+#EXTINF:-1,tvg-id="cctv6" tvg-name="cctv6" tvg-logo="https://epg.v1.mk/logo/cctv6.png" group-title="央视",CCTV6
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227237/1.m3u8
+#EXTINF:-1,tvg-id="CCTV7" tvg-name="CCTV7" tvg-logo="https://epg.v1.mk/logo/CCTV7.png" group-title="央视",CCTV7
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226678/1.m3u8
+#EXTINF:-1,tvg-id="cctv8" tvg-name="cctv8" tvg-logo="https://epg.v1.mk/logo/cctv8.png" group-title="央视",CCTV8
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227264/1.m3u8
+#EXTINF:-1,tvg-id="cctv9" tvg-name="cctv9" tvg-logo="https://epg.v1.mk/logo/cctv9.png" group-title="央视",CCTV9
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226726/1.m3u8
+#EXTINF:-1,tvg-id="cctv10" tvg-name="cctv10" tvg-logo="https://epg.v1.mk/logo/cctv10.png" group-title="央视",CCTV10
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226528/1.m3u8
+#EXTINF:-1,tvg-id="cctv11" tvg-name="cctv11" tvg-logo="https://epg.v1.mk/logo/cctv11.png" group-title="央视",CCTV11
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226546/1.m3u8
+#EXTINF:-1,tvg-id="cctv12" tvg-name="cctv12" tvg-logo="https://epg.v1.mk/logo/cctv12.png" group-title="央视",CCTV12
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226560/1.m3u8
+#EXTINF:-1,tvg-id="cctv13" tvg-name="cctv13" tvg-logo="https://epg.v1.mk/logo/cctv13.png" group-title="央视",CCTV13
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226543/1.m3u8
+#EXTINF:-1,tvg-id="cctv14" tvg-name="cctv14" tvg-logo="https://epg.v1.mk/logo/cctv14.png" group-title="央视",CCTV14
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226572/1.m3u8
+#EXTINF:-1,tvg-id="cctv15" tvg-name="cctv15" tvg-logo="https://epg.v1.mk/logo/cctv15.png" group-title="央视",CCTV15
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226590/1.m3u8
+#EXTINF:-1,tvg-id="cctv16" tvg-name="cctv16" tvg-logo="https://epg.v1.mk/logo/cctv16.png" group-title="央视",CCTV16
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227532/1.m3u8
+#EXTINF:-1,tvg-id="cctv17" tvg-name="cctv17" tvg-logo="https://epg.v1.mk/logo/cctv17.png" group-title="央视",CCTV17
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226630/1.m3u8
+#EXTINF:-1,tvg-id="CCTV1" tvg-name="CCTV1" tvg-logo="https://epg.v1.mk/logo/CCTV1.png" group-title="央视",CCTV1
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227262/index.m3u8
+#EXTINF:-1,tvg-id="cctv2" tvg-name="cctv2" tvg-logo="https://epg.v1.mk/logo/cctv2.png" group-title="央视",CCTV2
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227165/index.m3u8
+#EXTINF:-1,tvg-id="cctv3" tvg-name="cctv3" tvg-logo="https://epg.v1.mk/logo/cctv3.png" group-title="央视",CCTV3
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227333/index.m3u8
+#EXTINF:-1,tvg-id="cctv4" tvg-name="cctv4" tvg-logo="https://epg.v1.mk/logo/cctv4.png" group-title="央视",CCTV4
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227235/index.m3u8
+#EXTINF:-1,tvg-id="cctv5" tvg-name="cctv5" tvg-logo="https://epg.v1.mk/logo/cctv5.png" group-title="央视",CCTV5
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227323/index.m3u8
+#EXTINF:-1,tvg-id="cctv5+" tvg-name="cctv5+" tvg-logo="https://epg.v1.mk/logo/cctv5+.png" group-title="央视",CCTV5+
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227348/index.m3u8
+#EXTINF:-1,tvg-id="cctv6" tvg-name="cctv6" tvg-logo="https://epg.v1.mk/logo/cctv6.png" group-title="央视",CCTV6
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227325/index.m3u8
+#EXTINF:-1,tvg-id="CCTV7" tvg-name="CCTV7" tvg-logo="https://epg.v1.mk/logo/CCTV7.png" group-title="央视",CCTV7
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227180/index.m3u8
+#EXTINF:-1,tvg-id="cctv8" tvg-name="cctv8" tvg-logo="https://epg.v1.mk/logo/cctv8.png" group-title="央视",CCTV8
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227327/index.m3u8
+#EXTINF:-1,tvg-id="cctv9" tvg-name="cctv9" tvg-logo="https://epg.v1.mk/logo/cctv9.png" group-title="央视",CCTV9
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227182/index.m3u8
+#EXTINF:-1,tvg-id="cctv10" tvg-name="cctv10" tvg-logo="https://epg.v1.mk/logo/cctv10.png" group-title="央视",CCTV10
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227169/index.m3u8
+#EXTINF:-1,tvg-id="cctv11" tvg-name="cctv11" tvg-logo="https://epg.v1.mk/logo/cctv11.png" group-title="央视",CCTV11
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227171/index.m3u8
+#EXTINF:-1,tvg-id="cctv12" tvg-name="cctv12" tvg-logo="https://epg.v1.mk/logo/cctv12.png" group-title="央视",CCTV12
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227184/index.m3u8
+#EXTINF:-1,tvg-id="cctv13" tvg-name="cctv13" tvg-logo="https://epg.v1.mk/logo/cctv13.png" group-title="央视",CCTV13
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227266/index.m3u8
+#EXTINF:-1,tvg-id="cctv14" tvg-name="cctv14" tvg-logo="https://epg.v1.mk/logo/cctv14.png" group-title="央视",CCTV14
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227173/index.m3u8
+#EXTINF:-1,tvg-id="cctv15" tvg-name="cctv15" tvg-logo="https://epg.v1.mk/logo/cctv15.png" group-title="央视",CCTV15
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227175/index.m3u8
+#EXTINF:-1,tvg-id="cctv16" tvg-name="cctv16" tvg-logo="https://epg.v1.mk/logo/cctv16.png" group-title="央视",CCTV16
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227532/index.m3u8
+#EXTINF:-1,tvg-id="cctv17" tvg-name="cctv17" tvg-logo="https://epg.v1.mk/logo/cctv17.png" group-title="央视",CCTV17
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227188/index.m3u8
+#EXTINF:-1,tvg-id="北京卫视" tvg-name="北京卫视" tvg-logo="https://epg.v1.mk/logo/北京卫视.png" group-title="北京",北京卫视
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226519/1.m3u8
+#EXTINF:-1,tvg-id="河南卫视" tvg-name="河南卫视" tvg-logo="https://epg.v1.mk/logo/河南卫视.png" group-title="河南",河南卫视
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226639/1.m3u8
+#EXTINF:-1,tvg-id="江苏卫视" tvg-name="江苏卫视" tvg-logo="https://epg.v1.mk/logo/江苏卫视.png" group-title="江苏",江苏卫视
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226722/1.m3u8
+#EXTINF:-1,tvg-id="浙江卫视" tvg-name="浙江卫视" tvg-logo="https://epg.v1.mk/logo/浙江卫视.png" group-title="浙江",浙江卫视
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226682/1.m3u8
+#EXTINF:-1,tvg-id="东方卫视" tvg-name="东方卫视" tvg-logo="https://epg.v1.mk/logo/东方卫视.png" group-title="卫视",东方卫视
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226681/1.m3u8
+#EXTINF:-1,tvg-id="天津卫视" tvg-name="天津卫视" tvg-logo="https://epg.v1.mk/logo/天津卫视.png" group-title="卫视",天津卫视
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226621/1.m3u8
+#EXTINF:-1,tvg-id="山东卫视" tvg-name="山东卫视" tvg-logo="https://epg.v1.mk/logo/山东卫视.png" group-title="山东",山东卫视
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226564/1.m3u8
+#EXTINF:-1,tvg-id="安徽卫视" tvg-name="安徽卫视" tvg-logo="https://epg.v1.mk/logo/安徽卫视.png" group-title="安徽",安徽卫视
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226578/1.m3u8
+#EXTINF:-1,tvg-id="深圳卫视" tvg-name="深圳卫视" tvg-logo="https://epg.v1.mk/logo/深圳卫视.png" group-title="卫视",深圳卫视
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226700/1.m3u8
+#EXTINF:-1,tvg-id="江西卫视" tvg-name="江西卫视" tvg-logo="https://epg.v1.mk/logo/江西卫视.png" group-title="江西",江西卫视
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226594/1.m3u8
+#EXTINF:-1,tvg-id="湖南卫视" tvg-name="湖南卫视" tvg-logo="https://epg.v1.mk/logo/湖南卫视.png" group-title="湖南",湖南卫视
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226659/1.m3u8
+#EXTINF:-1,tvg-id="湖北卫视" tvg-name="湖北卫视" tvg-logo="https://epg.v1.mk/logo/湖北卫视.png" group-title="湖北",湖北卫视
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226579/1.m3u8
+#EXTINF:-1,tvg-id="四川卫视" tvg-name="四川卫视" tvg-logo="https://epg.v1.mk/logo/四川卫视.png" group-title="四川",四川卫视
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226573/1.m3u8
+#EXTINF:-1,tvg-id="云南卫视" tvg-name="云南卫视" tvg-logo="https://epg.v1.mk/logo/云南卫视.png" group-title="云南",云南卫视
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226660/1.m3u8
+#EXTINF:-1,tvg-id="贵州卫视" tvg-name="贵州卫视" tvg-logo="https://epg.v1.mk/logo/贵州卫视.png" group-title="贵州",贵州卫视
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226632/1.m3u8
+#EXTINF:-1,tvg-id="辽宁卫视" tvg-name="辽宁卫视" tvg-logo="https://epg.v1.mk/logo/辽宁卫视.png" group-title="辽宁",辽宁卫视
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226586/1.m3u8
+#EXTINF:-1,tvg-id="东南卫视" tvg-name="东南卫视" tvg-logo="https://epg.v1.mk/logo/东南卫视.png" group-title="卫视",东南卫视
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226720/1.m3u8
+#EXTINF:-1,tvg-id="重庆卫视" tvg-name="重庆卫视" tvg-logo="https://epg.v1.mk/logo/重庆卫视.png" group-title="重庆",重庆卫视
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226676/1.m3u8
+#EXTINF:-1,tvg-id="广东卫视" tvg-name="广东卫视" tvg-logo="https://epg.v1.mk/logo/广东卫视.png" group-title="广东",广东卫视
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226525/1.m3u8
+#EXTINF:-1,tvg-id="广西卫视" tvg-name="广西卫视" tvg-logo="https://epg.v1.mk/logo/广西卫视.png" group-title="卫视",广西卫视
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226540/1.m3u8
+#EXTINF:-1,tvg-id="河北卫视" tvg-name="河北卫视" tvg-logo="https://epg.v1.mk/logo/河北卫视.png" group-title="河北",河北卫视
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226611/1.m3u8
+#EXTINF:-1,tvg-id="海南卫视" tvg-name="海南卫视" tvg-logo="https://epg.v1.mk/logo/海南卫视.png" group-title="海南",海南卫视
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226562/1.m3u8
+#EXTINF:-1,tvg-id="吉林卫视" tvg-name="吉林卫视" tvg-logo="https://epg.v1.mk/logo/吉林卫视.png" group-title="吉林",吉林卫视
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226684/1.m3u8
+#EXTINF:-1,tvg-id="山西卫视" tvg-name="山西卫视" tvg-logo="https://epg.v1.mk/logo/山西卫视.png" group-title="山西",山西卫视
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226552/1.m3u8
+#EXTINF:-1,tvg-id="陕西卫视" tvg-name="陕西卫视" tvg-logo="https://epg.v1.mk/logo/陕西卫视.png" group-title="陕西",陕西卫视
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226591/1.m3u8
+#EXTINF:-1,tvg-id="甘肃卫视" tvg-name="甘肃卫视" tvg-logo="https://epg.v1.mk/logo/甘肃卫视.png" group-title="甘肃",甘肃卫视
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226547/1.m3u8
+#EXTINF:-1,tvg-id="宁夏卫视" tvg-name="宁夏卫视" tvg-logo="https://epg.v1.mk/logo/宁夏卫视.png" group-title="卫视",宁夏卫视
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226710/1.m3u8
+#EXTINF:-1,tvg-id="青海卫视" tvg-name="青海卫视" tvg-logo="https://epg.v1.mk/logo/青海卫视.png" group-title="青海",青海卫视
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226584/1.m3u8
+#EXTINF:-1,tvg-id="西藏卫视" tvg-name="西藏卫视" tvg-logo="https://epg.v1.mk/logo/西藏卫视.png" group-title="卫视",西藏卫视
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226669/1.m3u8
+#EXTINF:-1,tvg-id="新疆卫视" tvg-name="新疆卫视" tvg-logo="https://epg.v1.mk/logo/新疆卫视.png" group-title="卫视",新疆卫视
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226657/1.m3u8
+#EXTINF:-1,tvg-id="延边卫视" tvg-name="延边卫视" tvg-logo="https://epg.v1.mk/logo/延边卫视.png" group-title="卫视",延边卫视
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227253/1.m3u8
+#EXTINF:-1,tvg-id="康巴卫视" tvg-name="康巴卫视" tvg-logo="https://epg.v1.mk/logo/康巴卫视.png" group-title="卫视",康巴卫视
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227259/1.m3u8
+#EXTINF:-1,tvg-id="黑龙江卫视" tvg-name="黑龙江卫视" tvg-logo="https://epg.v1.mk/logo/黑龙江卫视.png" group-title="黑龙江",黑龙江卫视
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226533/1.m3u8
+#EXTINF:-1,tvg-id="内蒙古卫视" tvg-name="内蒙古卫视" tvg-logo="https://epg.v1.mk/logo/内蒙古卫视.png" group-title="卫视",内蒙古卫视
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226517/1.m3u8
+#EXTINF:-1,tvg-id="河南卫视" tvg-name="河南卫视" tvg-logo="https://epg.v1.mk/logo/河南卫视.png" group-title="河南",河南卫视
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226526/index.m3u8
+#EXTINF:-1,tvg-id="兵团卫视" tvg-name="兵团卫视" tvg-logo="https://epg.v1.mk/logo/兵团卫视.png" group-title="卫视",兵团卫视
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227402/index.m3u8
+#EXTINF:-1,tvg-id="西藏卫视" tvg-name="西藏卫视" tvg-logo="https://epg.v1.mk/logo/西藏卫视.png" group-title="卫视",西藏卫视
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227218/index.m3u8
+#EXTINF:-1,tvg-id="新疆卫视" tvg-name="新疆卫视" tvg-logo="https://epg.v1.mk/logo/新疆卫视.png" group-title="卫视",新疆卫视
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227193/index.m3u8
+#EXTINF:-1,tvg-id="青海卫视" tvg-name="青海卫视" tvg-logo="https://epg.v1.mk/logo/青海卫视.png" group-title="青海",青海卫视
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227189/index.m3u8
+#EXTINF:-1,tvg-id="广西卫视" tvg-name="广西卫视" tvg-logo="https://epg.v1.mk/logo/广西卫视.png" group-title="卫视",广西卫视
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227242/index.m3u8
+#EXTINF:-1,tvg-id="海南卫视" tvg-name="海南卫视" tvg-logo="https://epg.v1.mk/logo/海南卫视.png" group-title="海南",海南卫视
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226562/index.m3u8
+#EXTINF:-1,tvg-id="宁夏卫视" tvg-name="宁夏卫视" tvg-logo="https://epg.v1.mk/logo/宁夏卫视.png" group-title="卫视",宁夏卫视
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227187/index.m3u8
+#EXTINF:-1,tvg-id="山西卫视" tvg-name="山西卫视" tvg-logo="https://epg.v1.mk/logo/山西卫视.png" group-title="山西",山西卫视
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227191/index.m3u8
+#EXTINF:-1,tvg-id="重庆卫视" tvg-name="重庆卫视" tvg-logo="https://epg.v1.mk/logo/重庆卫视.png" group-title="重庆",重庆卫视
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227220/index.m3u8
+#EXTINF:-1,tvg-id="天津卫视" tvg-name="天津卫视" tvg-logo="https://epg.v1.mk/logo/天津卫视.png" group-title="卫视",天津卫视
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227209/index.m3u8
+#EXTINF:-1,tvg-id="东南卫视" tvg-name="东南卫视" tvg-logo="https://epg.v1.mk/logo/东南卫视.png" group-title="卫视",东南卫视
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227195/index.m3u8
+#EXTINF:-1,tvg-id="湖北卫视" tvg-name="湖北卫视" tvg-logo="https://epg.v1.mk/logo/湖北卫视.png" group-title="湖北",湖北卫视
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227238/index.m3u8
+#EXTINF:-1,tvg-id="吉林卫视" tvg-name="吉林卫视" tvg-logo="https://epg.v1.mk/logo/吉林卫视.png" group-title="吉林",吉林卫视
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227240/index.m3u8
+#EXTINF:-1,tvg-id="深圳卫视" tvg-name="深圳卫视" tvg-logo="https://epg.v1.mk/logo/深圳卫视.png" group-title="卫视",深圳卫视
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227428/index.m3u8
+#EXTINF:-1,tvg-id="云南卫视" tvg-name="云南卫视" tvg-logo="https://epg.v1.mk/logo/云南卫视.png" group-title="云南",云南卫视
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227211/index.m3u8
+#EXTINF:-1,tvg-id="江西卫视" tvg-name="江西卫视" tvg-logo="https://epg.v1.mk/logo/江西卫视.png" group-title="江西",江西卫视
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227226/index.m3u8
+#EXTINF:-1,tvg-id="四川卫视" tvg-name="四川卫视" tvg-logo="https://epg.v1.mk/logo/四川卫视.png" group-title="四川",四川卫视
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227197/index.m3u8
+#EXTINF:-1,tvg-id="湖南卫视" tvg-name="湖南卫视" tvg-logo="https://epg.v1.mk/logo/湖南卫视.png" group-title="湖南",湖南卫视
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227205/index.m3u8
+#EXTINF:-1,tvg-id="浙江卫视" tvg-name="浙江卫视" tvg-logo="https://epg.v1.mk/logo/浙江卫视.png" group-title="浙江",浙江卫视
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227202/index.m3u8
+#EXTINF:-1,tvg-id="东方卫视" tvg-name="东方卫视" tvg-logo="https://epg.v1.mk/logo/东方卫视.png" group-title="卫视",东方卫视
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227199/index.m3u8
+#EXTINF:-1,tvg-id="江苏卫视" tvg-name="江苏卫视" tvg-logo="https://epg.v1.mk/logo/江苏卫视.png" group-title="江苏",江苏卫视
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227228/index.m3u8
+#EXTINF:-1,tvg-id="北京卫视" tvg-name="北京卫视" tvg-logo="https://epg.v1.mk/logo/北京卫视.png" group-title="北京",北京卫视
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226519/index.m3u8
+#EXTINF:-1,tvg-id="广东卫视" tvg-name="广东卫视" tvg-logo="https://epg.v1.mk/logo/广东卫视.png" group-title="广东",广东卫视
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227415/index.m3u8
+#EXTINF:-1,tvg-id="安徽卫视" tvg-name="安徽卫视" tvg-logo="https://epg.v1.mk/logo/安徽卫视.png" group-title="安徽",安徽卫视
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227230/index.m3u8
+#EXTINF:-1,tvg-id="山东卫视" tvg-name="山东卫视" tvg-logo="https://epg.v1.mk/logo/山东卫视.png" group-title="山东",山东卫视
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227234/index.m3u8
+#EXTINF:-1,tvg-id="辽宁卫视" tvg-name="辽宁卫视" tvg-logo="https://epg.v1.mk/logo/辽宁卫视.png" group-title="辽宁",辽宁卫视
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227236/index.m3u8
+#EXTINF:-1,tvg-id="陕西卫视" tvg-name="陕西卫视" tvg-logo="https://epg.v1.mk/logo/陕西卫视.png" group-title="陕西",陕西卫视
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227216/index.m3u8
+#EXTINF:-1,tvg-id="安多卫视" tvg-name="安多卫视" tvg-logo="https://epg.v1.mk/logo/安多卫视.png" group-title="卫视",安多卫视
+http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225659/index.m3u8
+#EXTINF:-1,tvg-id="贵州卫视" tvg-name="贵州卫视" tvg-logo="https://epg.v1.mk/logo/贵州卫视.png" group-title="贵州",贵州卫视
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227224/index.m3u8
+#EXTINF:-1,tvg-id="河北卫视" tvg-name="河北卫视" tvg-logo="https://epg.v1.mk/logo/河北卫视.png" group-title="河北",河北卫视
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227222/index.m3u8
+#EXTINF:-1,tvg-id="康巴卫视" tvg-name="康巴卫视" tvg-logo="https://epg.v1.mk/logo/康巴卫视.png" group-title="卫视",康巴卫视
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227259/index.m3u8
+#EXTINF:-1,tvg-id="延边卫视" tvg-name="延边卫视" tvg-logo="https://epg.v1.mk/logo/延边卫视.png" group-title="卫视",延边卫视
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227253/index.m3u8
+#EXTINF:-1,tvg-id="三沙卫视" tvg-name="三沙卫视" tvg-logo="https://epg.v1.mk/logo/三沙卫视.png" group-title="卫视",三沙卫视
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227404/index.m3u8
+#EXTINF:-1,tvg-id="厦门卫视" tvg-name="厦门卫视" tvg-logo="https://epg.v1.mk/logo/厦门卫视.png" group-title="卫视",厦门卫视
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227375/index.m3u8
+#EXTINF:-1,tvg-id="黑龙江卫视" tvg-name="黑龙江卫视" tvg-logo="https://epg.v1.mk/logo/黑龙江卫视.png" group-title="黑龙江",黑龙江卫视
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227207/index.m3u8
+#EXTINF:-1,tvg-id="内蒙古卫视" tvg-name="内蒙古卫视" tvg-logo="https://epg.v1.mk/logo/内蒙古卫视.png" group-title="卫视",内蒙古卫视
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227185/index.m3u8
+#EXTINF:-1,tvg-id="山东教育卫视" tvg-name="山东教育卫视" tvg-logo="https://epg.v1.mk/logo/山东教育卫视.png" group-title="山东",山东教育卫视
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227214/index.m3u8
+#EXTINF:-1,tvg-id="风云音乐" tvg-name="风云音乐" tvg-logo="https://epg.v1.mk/logo/风云音乐.png" group-title="央视",CCTV风云音乐
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227504/index.m3u8
+#EXTINF:-1,tvg-id="央视台球" tvg-name="央视台球" tvg-logo="https://epg.v1.mk/logo/央视台球.png" group-title="央视",CCTV央视台球
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227506/index.m3u8
+#EXTINF:-1,tvg-id="风云足球" tvg-name="风云足球" tvg-logo="https://epg.v1.mk/logo/风云足球.png" group-title="央视",CCTV风云足球
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227489/index.m3u8
+#EXTINF:-1,tvg-id="高尔夫网球" tvg-name="高尔夫网球" tvg-logo="https://epg.v1.mk/logo/高尔夫网球.png" group-title="央视",CCTV高尔夫网球
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227508/index.m3u8
+#EXTINF:-1,tvg-id="女性时尚" tvg-name="女性时尚" tvg-logo="https://epg.v1.mk/logo/女性时尚.png" group-title="央视",CCTV女性时尚
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227510/index.m3u8
+#EXTINF:-1,tvg-id="世界地理" tvg-name="世界地理" tvg-logo="https://epg.v1.mk/logo/世界地理.png" group-title="央视",CCTV世界地理
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227512/index.m3u8
+#EXTINF:-1,tvg-id="央视文化精品" tvg-name="央视文化精品" tvg-logo="https://epg.v1.mk/logo/央视文化精品.png" group-title="央视",CCTV央视文化精品
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227514/index.m3u8
+#EXTINF:-1,tvg-id="兵器科技" tvg-name="兵器科技" tvg-logo="https://epg.v1.mk/logo/兵器科技.png" group-title="央视",CCTV兵器科技
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227485/index.m3u8
+#EXTINF:-1,tvg-id="卫生健康" tvg-name="卫生健康" tvg-logo="https://epg.v1.mk/logo/卫生健康.png" group-title="央视",CCTV卫生健康
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227516/index.m3u8
+#EXTINF:-1,tvg-id="chc动作电影" tvg-name="chc动作电影" tvg-logo="https://epg.v1.mk/logo/chc动作电影.png" group-title="其他",CHC动作电影
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227479/index.m3u8
+#EXTINF:-1,tvg-id="chc家庭影院" tvg-name="chc家庭影院" tvg-logo="https://epg.v1.mk/logo/chc家庭影院.png" group-title="其他",CHC家庭影院
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227477/index.m3u8
+#EXTINF:-1,tvg-id="CHC影迷电影" tvg-name="CHC影迷电影" tvg-logo="https://epg.v1.mk/logo/CHC影迷电影.png" group-title="其他",CHC影迷电影
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227522/index.m3u8
+#EXTINF:-1,tvg-id="第一剧场" tvg-name="第一剧场" tvg-logo="https://epg.v1.mk/logo/第一剧场.png" group-title="央视",CCTV第一剧场
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227498/index.m3u8
+#EXTINF:-1,tvg-id="风云剧场" tvg-name="风云剧场" tvg-logo="https://epg.v1.mk/logo/风云剧场.png" group-title="央视",CCTV风云剧场
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227500/index.m3u8
+#EXTINF:-1,tvg-id="怀旧剧场" tvg-name="怀旧剧场" tvg-logo="https://epg.v1.mk/logo/怀旧剧场.png" group-title="央视",CCTV怀旧剧场
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227502/index.m3u8
+#EXTINF:-1,tvg-id="河南卫视" tvg-name="河南卫视" tvg-logo="https://epg.v1.mk/logo/河南卫视.png" group-title="河南",河南卫视
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226639/1.m3u8
+#EXTINF:-1,tvg-id="河南都市" tvg-name="河南都市" tvg-logo="https://epg.v1.mk/logo/河南都市.png" group-title="河南",河南都市
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227241/1.m3u8
+#EXTINF:-1,tvg-id="河南民生" tvg-name="河南民生" tvg-logo="https://epg.v1.mk/logo/河南民生.png" group-title="河南",河南民生
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227268/1.m3u8
+#EXTINF:-1,tvg-id="河南法治" tvg-name="河南法治" tvg-logo="https://epg.v1.mk/logo/河南法治.png" group-title="河南",河南法治
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226724/1.m3u8
+#EXTINF:-1,tvg-id="河南电视剧" tvg-name="河南电视剧" tvg-logo="https://epg.v1.mk/logo/河南电视剧.png" group-title="河南",河南电视剧
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226521/1.m3u8
+#EXTINF:-1,tvg-id="河南公共" tvg-name="河南公共" tvg-logo="https://epg.v1.mk/logo/河南公共.png" group-title="河南",河南公共
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227243/1.m3u8
+#EXTINF:-1,tvg-id="河南乡村频道A" tvg-name="河南乡村频道A" tvg-logo="https://epg.v1.mk/logo/河南乡村频道A.png" group-title="河南",河南乡村
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226576/1.m3u8
+#EXTINF:-1,tvg-id="河南新闻" tvg-name="河南新闻" tvg-logo="https://epg.v1.mk/logo/河南新闻.png" group-title="河南",河南新闻
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226544/1.m3u8
+#EXTINF:-1,tvg-id="H欢腾购物" tvg-name="H欢腾购物" tvg-logo="https://epg.v1.mk/logo/H欢腾购物.png" group-title="其他",欢腾购物
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226535/1.m3u8
+#EXTINF:-1,tvg-id="安徽移动电视" tvg-name="安徽移动电视" tvg-logo="https://epg.v1.mk/logo/安徽移动电视.png" group-title="其他",移动电视
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226871/1.m3u8
+#EXTINF:-1,tvg-id="梨园" tvg-name="梨园" tvg-logo="https://epg.v1.mk/logo/梨园.png" group-title="其他",梨园频道
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226438/1.m3u8
+#EXTINF:-1,tvg-id="武术世界" tvg-name="武术世界" tvg-logo="https://epg.v1.mk/logo/武术世界.png" group-title="其他",武术世界
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226440/1.m3u8
+#EXTINF:-1,tvg-id="文物宝库" tvg-name="文物宝库" tvg-logo="https://epg.v1.mk/logo/文物宝库.png" group-title="其他",文物宝库
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226447/1.m3u8
+#EXTINF:-1,tvg-id="cctv-卫生健康" tvg-name="cctv-卫生健康" tvg-logo="https://epg.v1.mk/logo/cctv-卫生健康.png" group-title="河南",健康河南
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227110/1.m3u8
+#EXTINF:-1,tvg-id="河南卫视" tvg-name="河南卫视" tvg-logo="https://epg.v1.mk/logo/河南卫视.png" group-title="河南",河南卫视
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226526/index.m3u8
+#EXTINF:-1,tvg-id="河南都市" tvg-name="河南都市" tvg-logo="https://epg.v1.mk/logo/河南都市.png" group-title="河南",河南都市
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227241/index.m3u8
+#EXTINF:-1,tvg-id="河南民生" tvg-name="河南民生" tvg-logo="https://epg.v1.mk/logo/河南民生.png" group-title="河南",河南民生
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227268/index.m3u8
+#EXTINF:-1,tvg-id="河南公共" tvg-name="河南公共" tvg-logo="https://epg.v1.mk/logo/河南公共.png" group-title="河南",河南公共
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227243/index.m3u8
+#EXTINF:-1,tvg-id="河南法治" tvg-name="河南法治" tvg-logo="https://epg.v1.mk/logo/河南法治.png" group-title="河南",河南法治
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226724/index.m3u8
+#EXTINF:-1,tvg-id="河南电视剧" tvg-name="河南电视剧" tvg-logo="https://epg.v1.mk/logo/河南电视剧.png" group-title="河南",河南电视剧
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227270/index.m3u8
+#EXTINF:-1,tvg-id="河南乡村频道A" tvg-name="河南乡村频道A" tvg-logo="https://epg.v1.mk/logo/河南乡村频道A.png" group-title="河南",河南乡村
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226576/index.m3u8
+#EXTINF:-1,tvg-id="河南新闻" tvg-name="河南新闻" tvg-logo="https://epg.v1.mk/logo/河南新闻.png" group-title="河南",河南新闻
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226544/index.m3u8
+#EXTINF:-1,tvg-id="H欢腾购物" tvg-name="H欢腾购物" tvg-logo="https://epg.v1.mk/logo/H欢腾购物.png" group-title="其他",欢腾购物
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226535/index.m3u8
+#EXTINF:-1,tvg-id="安徽移动电视" tvg-name="安徽移动电视" tvg-logo="https://epg.v1.mk/logo/安徽移动电视.png" group-title="其他",移动电视
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226871/index.m3u8
+#EXTINF:-1,tvg-id="梨园" tvg-name="梨园" tvg-logo="https://epg.v1.mk/logo/梨园.png" group-title="其他",梨园频道
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226561/index.m3u8
+#EXTINF:-1,tvg-id="武术世界" tvg-name="武术世界" tvg-logo="https://epg.v1.mk/logo/武术世界.png" group-title="其他",武术世界
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226440/index.m3u8
+#EXTINF:-1,tvg-id="文物宝库" tvg-name="文物宝库" tvg-logo="https://epg.v1.mk/logo/文物宝库.png" group-title="其他",文物宝库
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226638/index.m3u8
+#EXTINF:-1,tvg-id="cctv-卫生健康" tvg-name="cctv-卫生健康" tvg-logo="https://epg.v1.mk/logo/cctv-卫生健康.png" group-title="河南",健康河南
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227110/index.m3u8
+#EXTINF:-1,tvg-id="cctv4k" tvg-name="cctv4k" tvg-logo="https://epg.v1.mk/logo/cctv4k.png" group-title="央视",CCTV4K
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227426/index.m3u8
+#EXTINF:-1,tvg-id="cctv4k" tvg-name="cctv4k" tvg-logo="https://epg.v1.mk/logo/cctv4k.png" group-title="央视",CCTV4K
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227382/index.m3u8
+#EXTINF:-1,tvg-id="湖南卫视4" tvg-name="湖南卫视4" tvg-logo="https://epg.v1.mk/logo/湖南卫视4.png" group-title="湖南",湖南卫视4K
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227425/index.m3u8
+#EXTINF:-1,tvg-id="东方卫视" tvg-name="东方卫视" tvg-logo="https://epg.v1.mk/logo/东方卫视.png" group-title="卫视",东方卫视4K
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227427/index.m3u8
+#EXTINF:-1,tvg-id="江苏卫视" tvg-name="江苏卫视" tvg-logo="https://epg.v1.mk/logo/江苏卫视.png" group-title="江苏",江苏卫视4K
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227436/index.m3u8
+#EXTINF:-1,tvg-id="浙江卫视4" tvg-name="浙江卫视4" tvg-logo="https://epg.v1.mk/logo/浙江卫视4.png" group-title="浙江",浙江卫视4K
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227438/index.m3u8
+#EXTINF:-1,tvg-id="山东卫视4" tvg-name="山东卫视4" tvg-logo="https://epg.v1.mk/logo/山东卫视4.png" group-title="山东",山东卫视4K
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227442/index.m3u8
+#EXTINF:-1,tvg-id="四川卫视" tvg-name="四川卫视" tvg-logo="https://epg.v1.mk/logo/四川卫视.png" group-title="四川",四川卫视4K
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227444/index.m3u8
+#EXTINF:-1,tvg-id="北京卫视4" tvg-name="北京卫视4" tvg-logo="https://epg.v1.mk/logo/北京卫视4.png" group-title="北京",北京卫视4K
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227411/index.m3u8
+#EXTINF:-1,tvg-id="北京卫视4" tvg-name="北京卫视4" tvg-logo="https://epg.v1.mk/logo/北京卫视4.png" group-title="北京",北京卫视4K
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226677/index.m3u8
+#EXTINF:-1,tvg-id="广东卫视4" tvg-name="广东卫视4" tvg-logo="https://epg.v1.mk/logo/广东卫视4.png" group-title="广东",广东卫视4K
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227415/index.m3u8
+#EXTINF:-1,tvg-id="深圳卫视4" tvg-name="深圳卫视4" tvg-logo="https://epg.v1.mk/logo/深圳卫视4.png" group-title="卫视",深圳卫视4K
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227428/index.m3u8
+#EXTINF:-1,tvg-id="重庆卫视" tvg-name="重庆卫视" tvg-logo="https://epg.v1.mk/logo/重庆卫视.png" group-title="重庆",重庆卫视4K
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227540/index.m3u8
+#EXTINF:-1,tvg-id="贵州卫视-3" tvg-name="贵州卫视-3" tvg-logo="https://epg.v1.mk/logo/贵州卫视-3.png" group-title="贵州",贵州卫视4K
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227542/index.m3u8
+#EXTINF:-1,tvg-id="天津卫视4" tvg-name="天津卫视4" tvg-logo="https://epg.v1.mk/logo/天津卫视4.png" group-title="卫视",天津卫视4K
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227544/index.m3u8
+#EXTINF:-1,tvg-id="辽宁卫视4" tvg-name="辽宁卫视4" tvg-logo="https://epg.v1.mk/logo/辽宁卫视4.png" group-title="辽宁",辽宁卫视4K
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227546/index.m3u8
+#EXTINF:-1,tvg-id="江西卫视" tvg-name="江西卫视" tvg-logo="https://epg.v1.mk/logo/江西卫视.png" group-title="江西",江西卫视4K
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227552/index.m3u8
+#EXTINF:-1,tvg-id="多彩云导视HD" tvg-name="多彩云导视HD" tvg-logo="https://epg.v1.mk/logo/多彩云导视HD.png" group-title="其他",多彩文体4K
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226704/index.m3u8
+#EXTINF:-1,tvg-id="多彩云导视HD" tvg-name="多彩云导视HD" tvg-logo="https://epg.v1.mk/logo/多彩云导视HD.png" group-title="其他",多彩文体4K
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226704/1.m3u8
+#EXTINF:-1,tvg-id="郑州新闻综合" tvg-name="郑州新闻综合" tvg-logo="https://epg.v1.mk/logo/郑州新闻综合.png" group-title="其他",郑州新闻频道
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226618/index.m3u8
+#EXTINF:-1,tvg-id="郑州商都" tvg-name="郑州商都" tvg-logo="https://epg.v1.mk/logo/郑州商都.png" group-title="其他",郑州商都频道
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226650/index.m3u8
+#EXTINF:-1,tvg-id="郑州文体旅游" tvg-name="郑州文体旅游" tvg-logo="https://epg.v1.mk/logo/郑州文体旅游.png" group-title="其他",郑州文体频道
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226627/index.m3u8
+#EXTINF:-1,tvg-id="郑州商都" tvg-name="郑州商都" tvg-logo="https://epg.v1.mk/logo/郑州商都.png" group-title="其他",郑州豫剧频道
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226645/index.m3u8
+#EXTINF:-1,tvg-id="郑州妇女儿童" tvg-name="郑州妇女儿童" tvg-logo="https://epg.v1.mk/logo/郑州妇女儿童.png" group-title="其他",郑州妇女儿童
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226686/index.m3u8
+#EXTINF:-1,tvg-id="郑州都市生活" tvg-name="郑州都市生活" tvg-logo="https://epg.v1.mk/logo/郑州都市生活.png" group-title="其他",郑州都市生活
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226708/index.m3u8
+#EXTINF:-1,tvg-id="荥阳电视台" tvg-name="荥阳电视台" tvg-logo="https://epg.v1.mk/logo/荥阳电视台.png" group-title="其他",荥阳综合
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226673/index.m3u8
+#EXTINF:-1,tvg-id="开封" tvg-name="开封" tvg-logo="https://epg.v1.mk/logo/开封.png" group-title="其他",开封综合
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226689/index.m3u8
+#EXTINF:-1,tvg-id="开封文化旅游" tvg-name="开封文化旅游" tvg-logo="https://epg.v1.mk/logo/开封文化旅游.png" group-title="其他",开封文旅
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226515/index.m3u8
+#EXTINF:-1,tvg-id="龍祥" tvg-name="龍祥" tvg-logo="https://epg.v1.mk/logo/龍祥.png" group-title="其他",祥符电视台
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227349/index.m3u8
+#EXTINF:-1,tvg-id="杞县新闻综合" tvg-name="杞县新闻综合" tvg-logo="https://epg.v1.mk/logo/杞县新闻综合.png" group-title="其他",杞县综合
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227100/index.m3u8
+#EXTINF:-1,tvg-id="兰考新闻频道" tvg-name="兰考新闻频道" tvg-logo="https://epg.v1.mk/logo/兰考新闻频道.png" group-title="其他",兰考综合
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227377/index.m3u8
+#EXTINF:-1,tvg-id="商丘" tvg-name="商丘" tvg-logo="https://epg.v1.mk/logo/商丘.png" group-title="其他",商丘综合
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226550/index.m3u8
+#EXTINF:-1,tvg-id="商丘" tvg-name="商丘" tvg-logo="https://epg.v1.mk/logo/商丘.png" group-title="其他",商丘文科
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226551/index.m3u8
+#EXTINF:-1,tvg-id="商丘" tvg-name="商丘" tvg-logo="https://epg.v1.mk/logo/商丘.png" group-title="其他",商丘公共
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226539/index.m3u8
+#EXTINF:-1,tvg-id="四川叙永" tvg-name="四川叙永" tvg-logo="https://epg.v1.mk/logo/四川叙永.png" group-title="其他",永城综合
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227057/index.m3u8
+#EXTINF:-1,tvg-id="洛阳" tvg-name="洛阳" tvg-logo="https://epg.v1.mk/logo/洛阳.png" group-title="其他",洛阳综合
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226542/index.m3u8
+#EXTINF:-1,tvg-id="洛阳科教" tvg-name="洛阳科教" tvg-logo="https://epg.v1.mk/logo/洛阳科教.png" group-title="其他",洛阳科教
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226554/index.m3u8
+#EXTINF:-1,tvg-id="洛阳" tvg-name="洛阳" tvg-logo="https://epg.v1.mk/logo/洛阳.png" group-title="其他",洛阳文娱
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226537/index.m3u8
+#EXTINF:-1,tvg-id="驻马店" tvg-name="驻马店" tvg-logo="https://epg.v1.mk/logo/驻马店.png" group-title="其他",驻马店1套
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226613/index.m3u8
+#EXTINF:-1,tvg-id="驻马店" tvg-name="驻马店" tvg-logo="https://epg.v1.mk/logo/驻马店.png" group-title="其他",驻马店2套
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226598/index.m3u8
+#EXTINF:-1,tvg-id="上海ICS" tvg-name="上海ICS" tvg-logo="https://epg.v1.mk/logo/上海ICS.png" group-title="其他",上蔡-1
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227065/index.m3u8
+#EXTINF:-1,tvg-id="周口" tvg-name="周口" tvg-logo="https://epg.v1.mk/logo/周口.png" group-title="其他",周口综合
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226582/index.m3u8
+#EXTINF:-1,tvg-id="周口" tvg-name="周口" tvg-logo="https://epg.v1.mk/logo/周口.png" group-title="其他",周口公共
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226626/index.m3u8
+#EXTINF:-1,tvg-id="周口" tvg-name="周口" tvg-logo="https://epg.v1.mk/logo/周口.png" group-title="其他",周口教育
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226636/index.m3u8
+#EXTINF:-1,tvg-id="邯郸公共" tvg-name="邯郸公共" tvg-logo="https://epg.v1.mk/logo/邯郸公共.png" group-title="其他",郸城县台
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227083/index.m3u8
+#EXTINF:-1,tvg-id="项城电视台" tvg-name="项城电视台" tvg-logo="https://epg.v1.mk/logo/项城电视台.png" group-title="其他",项城电视台
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226541/index.m3u8
+#EXTINF:-1,tvg-id="信阳" tvg-name="信阳" tvg-logo="https://epg.v1.mk/logo/信阳.png" group-title="其他",信阳综合
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226646/index.m3u8
+#EXTINF:-1,tvg-id="信阳" tvg-name="信阳" tvg-logo="https://epg.v1.mk/logo/信阳.png" group-title="其他",信阳文旅
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226658/index.m3u8
+#EXTINF:-1,tvg-id="信阳" tvg-name="信阳" tvg-logo="https://epg.v1.mk/logo/信阳.png" group-title="其他",信阳教育
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226674/index.m3u8
+#EXTINF:-1,tvg-id="信阳" tvg-name="信阳" tvg-logo="https://epg.v1.mk/logo/信阳.png" group-title="其他",信阳光山综合
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227055/index.m3u8
+#EXTINF:-1,tvg-id="信阳" tvg-name="信阳" tvg-logo="https://epg.v1.mk/logo/信阳.png" group-title="其他",信阳新县台
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227090/index.m3u8
+#EXTINF:-1,tvg-id="安阳" tvg-name="安阳" tvg-logo="https://epg.v1.mk/logo/安阳.png" group-title="其他",安阳新闻
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226634/index.m3u8
+#EXTINF:-1,tvg-id="安阳" tvg-name="安阳" tvg-logo="https://epg.v1.mk/logo/安阳.png" group-title="其他",安阳文旅
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226642/index.m3u8
+#EXTINF:-1,tvg-id="安阳" tvg-name="安阳" tvg-logo="https://epg.v1.mk/logo/安阳.png" group-title="其他",安阳内黄
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226531/index.m3u8
+#EXTINF:-1,tvg-id="南阳" tvg-name="南阳" tvg-logo="https://epg.v1.mk/logo/南阳.png" group-title="其他",南阳综合
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226671/index.m3u8
+#EXTINF:-1,tvg-id="南阳" tvg-name="南阳" tvg-logo="https://epg.v1.mk/logo/南阳.png" group-title="其他",南阳科教
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226620/index.m3u8
+#EXTINF:-1,tvg-id="南阳" tvg-name="南阳" tvg-logo="https://epg.v1.mk/logo/南阳.png" group-title="其他",南阳镇平
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226534/index.m3u8
+#EXTINF:-1,tvg-id="南阳" tvg-name="南阳" tvg-logo="https://epg.v1.mk/logo/南阳.png" group-title="其他",南阳方城
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227254/index.m3u8
+#EXTINF:-1,tvg-id="未知频道" tvg-name="未知频道" tvg-logo="https://epg.v1.mk/logo/未知频道.png" group-title="其他",邓州综合
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226348/index.m3u8
+#EXTINF:-1,tvg-id="三门峡" tvg-name="三门峡" tvg-logo="https://epg.v1.mk/logo/三门峡.png" group-title="其他",三门峡综合
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226523/index.m3u8
+#EXTINF:-1,tvg-id="义马综合" tvg-name="义马综合" tvg-logo="https://epg.v1.mk/logo/义马综合.png" group-title="其他",义马电视台
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227079/index.m3u8
+#EXTINF:-1,tvg-id="渑池电视台" tvg-name="渑池电视台" tvg-logo="https://epg.v1.mk/logo/渑池电视台.png" group-title="其他",渑池综合
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226619/index.m3u8
+#EXTINF:-1,tvg-id="灵宝电视台" tvg-name="灵宝电视台" tvg-logo="https://epg.v1.mk/logo/灵宝电视台.png" group-title="其他",灵宝综合
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227099/index.m3u8
+#EXTINF:-1,tvg-id="陕西logo" tvg-name="陕西logo" tvg-logo="https://epg.v1.mk/logo/陕西logo.png" group-title="其他",陕州综合
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227250/index.m3u8
+#EXTINF:-1,tvg-id="濮阳" tvg-name="濮阳" tvg-logo="https://epg.v1.mk/logo/濮阳.png" group-title="其他",濮阳综合
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226643/index.m3u8
+#EXTINF:-1,tvg-id="濮阳" tvg-name="濮阳" tvg-logo="https://epg.v1.mk/logo/濮阳.png" group-title="其他",濮阳公共
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226664/index.m3u8
+#EXTINF:-1,tvg-id="濮阳" tvg-name="濮阳" tvg-logo="https://epg.v1.mk/logo/濮阳.png" group-title="其他",濮阳南乐
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227096/index.m3u8
+#EXTINF:-1,tvg-id="焦作综合" tvg-name="焦作综合" tvg-logo="https://epg.v1.mk/logo/焦作综合.png" group-title="其他",焦作综合
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226604/index.m3u8
+#EXTINF:-1,tvg-id="焦作教育" tvg-name="焦作教育" tvg-logo="https://epg.v1.mk/logo/焦作教育.png" group-title="其他",焦作教育
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226648/index.m3u8
+#EXTINF:-1,tvg-id="焦作" tvg-name="焦作" tvg-logo="https://epg.v1.mk/logo/焦作.png" group-title="其他",焦作文旅
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226616/index.m3u8
+#EXTINF:-1,tvg-id="未知频道" tvg-name="未知频道" tvg-logo="https://epg.v1.mk/logo/未知频道.png" group-title="其他",沁阳综合
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227347/index.m3u8
+#EXTINF:-1,tvg-id="淮阳影视" tvg-name="淮阳影视" tvg-logo="https://epg.v1.mk/logo/淮阳影视.png" group-title="其他",淮阳综合
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227066/index.m3u8
+#EXTINF:-1,tvg-id="孟州电视台" tvg-name="孟州电视台" tvg-logo="https://epg.v1.mk/logo/孟州电视台.png" group-title="其他",孟州综合
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227035/index.m3u8
+#EXTINF:-1,tvg-id="禹州电视台" tvg-name="禹州电视台" tvg-logo="https://epg.v1.mk/logo/禹州电视台.png" group-title="其他",禹州电视台
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226508/index.m3u8
+#EXTINF:-1,tvg-id="济源" tvg-name="济源" tvg-logo="https://epg.v1.mk/logo/济源.png" group-title="其他",济源-1
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226693/index.m3u8
+#EXTINF:-1,tvg-id="鹤壁" tvg-name="鹤壁" tvg-logo="https://epg.v1.mk/logo/鹤壁.png" group-title="其他",鹤壁综合
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226563/index.m3u8
+#EXTINF:-1,tvg-id="漯河" tvg-name="漯河" tvg-logo="https://epg.v1.mk/logo/漯河.png" group-title="其他",漯河综合
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226376/index.m3u8
+#EXTINF:-1,tvg-id="许昌" tvg-name="许昌" tvg-logo="https://epg.v1.mk/logo/许昌.png" group-title="其他",许昌综合
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226714/index.m3u8
+#EXTINF:-1,tvg-id="许昌" tvg-name="许昌" tvg-logo="https://epg.v1.mk/logo/许昌.png" group-title="其他",许昌农科
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226653/index.m3u8
+#EXTINF:-1,tvg-id="平顶山" tvg-name="平顶山" tvg-logo="https://epg.v1.mk/logo/平顶山.png" group-title="其他",平顶山综合
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226549/index.m3u8
+#EXTINF:-1,tvg-id="平顶山" tvg-name="平顶山" tvg-logo="https://epg.v1.mk/logo/平顶山.png" group-title="其他",平顶山公共
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226593/index.m3u8
+#EXTINF:-1,tvg-id="平顶山" tvg-name="平顶山" tvg-logo="https://epg.v1.mk/logo/平顶山.png" group-title="其他",平顶山城市
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226555/index.m3u8
+#EXTINF:-1,tvg-id="平顶山" tvg-name="平顶山" tvg-logo="https://epg.v1.mk/logo/平顶山.png" group-title="其他",平顶山教育
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227244/index.m3u8
+#EXTINF:-1,tvg-id="平顶山" tvg-name="平顶山" tvg-logo="https://epg.v1.mk/logo/平顶山.png" group-title="其他",平顶山郏县
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226712/index.m3u8
+#EXTINF:-1,tvg-id="宝丰电视台" tvg-name="宝丰电视台" tvg-logo="https://epg.v1.mk/logo/宝丰电视台.png" group-title="其他",宝丰电视台
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227081/index.m3u8
+#EXTINF:-1,tvg-id="叶县电视台" tvg-name="叶县电视台" tvg-logo="https://epg.v1.mk/logo/叶县电视台.png" group-title="其他",叶县电视台
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227159/index.m3u8
+#EXTINF:-1,tvg-id="NEWTV炫舞未來" tvg-name="NEWTV炫舞未來" tvg-logo="https://epg.v1.mk/logo/NEWTV炫舞未來.png" group-title="其他",舞钢电视台
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226527/index.m3u8
+#EXTINF:-1,tvg-id="新乡综合" tvg-name="新乡综合" tvg-logo="https://epg.v1.mk/logo/新乡综合.png" group-title="其他",新乡综合
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226688/index.m3u8
+#EXTINF:-1,tvg-id="新乡" tvg-name="新乡" tvg-logo="https://epg.v1.mk/logo/新乡.png" group-title="其他",新乡公共
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226667/index.m3u8
+#EXTINF:-1,tvg-id="新乡县" tvg-name="新乡县" tvg-logo="https://epg.v1.mk/logo/新乡县.png" group-title="其他",新乡县综合
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226603/index.m3u8
+#EXTINF:-1,tvg-id="卫辉综合频道" tvg-name="卫辉综合频道" tvg-logo="https://epg.v1.mk/logo/卫辉综合频道.png" group-title="其他",卫辉综合
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226538/index.m3u8
+#EXTINF:-1,tvg-id="获嘉综合" tvg-name="获嘉综合" tvg-logo="https://epg.v1.mk/logo/获嘉综合.png" group-title="其他",获嘉综合
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227097/index.m3u8
+#EXTINF:-1,tvg-id="原阳电视台" tvg-name="原阳电视台" tvg-logo="https://epg.v1.mk/logo/原阳电视台.png" group-title="其他",原阳电视台
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227069/index.m3u8
+#EXTINF:-1,tvg-id="延吉" tvg-name="延吉" tvg-logo="https://epg.v1.mk/logo/延吉.png" group-title="其他",延津电视台
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227098/index.m3u8
+#EXTINF:-1,tvg-id="新密综合频道" tvg-name="新密综合频道" tvg-logo="https://epg.v1.mk/logo/新密综合频道.png" group-title="其他",新密综合
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226565/index.m3u8
+#EXTINF:-1,tvg-id="新郑综合" tvg-name="新郑综合" tvg-logo="https://epg.v1.mk/logo/新郑综合.png" group-title="其他",新郑综合
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226577/index.m3u8
+#EXTINF:-1,tvg-id="封丘新闻综合" tvg-name="封丘新闻综合" tvg-logo="https://epg.v1.mk/logo/封丘新闻综合.png" group-title="其他",封丘新闻
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226595/index.m3u8
+#EXTINF:-1,tvg-id="登封综合" tvg-name="登封综合" tvg-logo="https://epg.v1.mk/logo/登封综合.png" group-title="其他",登封综合
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226661/index.m3u8
+#EXTINF:-1,tvg-id="孟州电视台" tvg-name="孟州电视台" tvg-logo="https://epg.v1.mk/logo/孟州电视台.png" group-title="其他",孟津综合
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226869/index.m3u8
+#EXTINF:-1,tvg-id="新蔡电视台" tvg-name="新蔡电视台" tvg-logo="https://epg.v1.mk/logo/新蔡电视台.png" group-title="其他",新蔡电视台
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226691/index.m3u8
+#EXTINF:-1,tvg-id="临平新闻" tvg-name="临平新闻" tvg-logo="https://epg.v1.mk/logo/临平新闻.png" group-title="其他",平桥广电
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226683/index.m3u8
+#EXTINF:-1,tvg-id="巩义电视台" tvg-name="巩义电视台" tvg-logo="https://epg.v1.mk/logo/巩义电视台.png" group-title="其他",巩义综合
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227088/index.m3u8
+#EXTINF:-1,tvg-id="淅川电视台" tvg-name="淅川电视台" tvg-logo="https://epg.v1.mk/logo/淅川电视台.png" group-title="其他",淅川电视台
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226631/index.m3u8
+#EXTINF:-1,tvg-id="CGTN西班牙" tvg-name="CGTN西班牙" tvg-logo="https://epg.v1.mk/logo/CGTN西班牙.png" group-title="其他",西平电视台
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226680/index.m3u8
+#EXTINF:-1,tvg-id="舞阳电视台" tvg-name="舞阳电视台" tvg-logo="https://epg.v1.mk/logo/舞阳电视台.png" group-title="其他",舞阳综合
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226902/index.m3u8
+#EXTINF:-1,tvg-id="卢氏电视台" tvg-name="卢氏电视台" tvg-logo="https://epg.v1.mk/logo/卢氏电视台.png" group-title="其他",卢氏综合
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227023/index.m3u8
+#EXTINF:-1,tvg-id="宜阳综合" tvg-name="宜阳综合" tvg-logo="https://epg.v1.mk/logo/宜阳综合.png" group-title="其他",宜阳综合
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227059/index.m3u8
+#EXTINF:-1,tvg-id="唐河电视台" tvg-name="唐河电视台" tvg-logo="https://epg.v1.mk/logo/唐河电视台.png" group-title="其他",唐河电视台
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227063/index.m3u8
+#EXTINF:-1,tvg-id="汝阳综合" tvg-name="汝阳综合" tvg-logo="https://epg.v1.mk/logo/汝阳综合.png" group-title="其他",汝阳综合
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227067/index.m3u8
+#EXTINF:-1,tvg-id="淇县电视台" tvg-name="淇县电视台" tvg-logo="https://epg.v1.mk/logo/淇县电视台.png" group-title="其他",淇县电视台
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227061/index.m3u8
+#EXTINF:-1,tvg-id="温县电视台" tvg-name="温县电视台" tvg-logo="https://epg.v1.mk/logo/温县电视台.png" group-title="其他",温县融媒
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227245/index.m3u8
+#EXTINF:-1,tvg-id="滑县电视台" tvg-name="滑县电视台" tvg-logo="https://epg.v1.mk/logo/滑县电视台.png" group-title="其他",滑县电视台
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227225/index.m3u8
+#EXTINF:-1,tvg-id="嵩县电视台" tvg-name="嵩县电视台" tvg-logo="https://epg.v1.mk/logo/嵩县电视台.png" group-title="其他",嵩县电视台
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226672/index.m3u8
+#EXTINF:-1,tvg-id="临颍综合" tvg-name="临颍综合" tvg-logo="https://epg.v1.mk/logo/临颍综合.png" group-title="其他",临颍县综合
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226873/index.m3u8
+#EXTINF:-1,tvg-id="新安综合频道" tvg-name="新安综合频道" tvg-logo="https://epg.v1.mk/logo/新安综合频道.png" group-title="其他",新安电视台
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227299/index.m3u8
+#EXTINF:-1,tvg-id="Astro华丽台" tvg-name="Astro华丽台" tvg-logo="https://epg.v1.mk/logo/Astro华丽台.png" group-title="其他",华龙有线
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227307/index.m3u8
+#EXTINF:-1,tvg-id="沈腾" tvg-name="沈腾" tvg-logo="https://epg.v1.mk/logo/沈腾.png" group-title="其他",沈丘综合
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227311/index.m3u8
+#EXTINF:-1,tvg-id="长城精品" tvg-name="长城精品" tvg-logo="https://epg.v1.mk/logo/长城精品.png" group-title="其他",长垣电视台
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227313/index.m3u8
+#EXTINF:-1,tvg-id="西华电视台" tvg-name="西华电视台" tvg-logo="https://epg.v1.mk/logo/西华电视台.png" group-title="其他",西华电视台
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227321/index.m3u8
+#EXTINF:-1,tvg-id="021新唐人亞太台" tvg-name="021新唐人亞太台" tvg-logo="https://epg.v1.mk/logo/021新唐人亞太台.png" group-title="其他",太康综合
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227330/index.m3u8
+#EXTINF:-1,tvg-id="辉县电视台" tvg-name="辉县电视台" tvg-logo="https://epg.v1.mk/logo/辉县电视台.png" group-title="其他",辉县综合
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227332/index.m3u8
+#EXTINF:-1,tvg-id="浚县电视台" tvg-name="浚县电视台" tvg-logo="https://epg.v1.mk/logo/浚县电视台.png" group-title="其他",浚县综合
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227344/index.m3u8
+#EXTINF:-1,tvg-id="汤汤" tvg-name="汤汤" tvg-logo="https://epg.v1.mk/logo/汤汤.png" group-title="其他",汤阴电视台
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227372/index.m3u8
+#EXTINF:-1,tvg-id="山东齐鲁" tvg-name="山东齐鲁" tvg-logo="https://epg.v1.mk/logo/山东齐鲁.png" group-title="其他",鲁山电视台
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227370/index.m3u8
+#EXTINF:-1,tvg-id="遂昌综合频道" tvg-name="遂昌综合频道" tvg-logo="https://epg.v1.mk/logo/遂昌综合频道.png" group-title="其他",遂平综合
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227396/index.m3u8
+#EXTINF:-1,tvg-id="襄城电视台" tvg-name="襄城电视台" tvg-logo="https://epg.v1.mk/logo/襄城电视台.png" group-title="其他",襄城综合
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227403/index.m3u8
+#EXTINF:-1,tvg-id="淮滨综合" tvg-name="淮滨综合" tvg-logo="https://epg.v1.mk/logo/淮滨综合.png" group-title="其他",淮滨综合
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227070/index.m3u8
+#EXTINF:-1,tvg-id="南阳" tvg-name="南阳" tvg-logo="https://epg.v1.mk/logo/南阳.png" group-title="其他",南阳综合
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226671/1.m3u8
+#EXTINF:-1,tvg-id="南阳" tvg-name="南阳" tvg-logo="https://epg.v1.mk/logo/南阳.png" group-title="其他",南阳公共
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226575/1.m3u8
+#EXTINF:-1,tvg-id="南阳" tvg-name="南阳" tvg-logo="https://epg.v1.mk/logo/南阳.png" group-title="其他",南阳科教
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226620/1.m3u8
+#EXTINF:-1,tvg-id="唐河电视台" tvg-name="唐河电视台" tvg-logo="https://epg.v1.mk/logo/唐河电视台.png" group-title="其他",唐河电视台
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227063/1.m3u8
+#EXTINF:-1,tvg-id="淅川电视台" tvg-name="淅川电视台" tvg-logo="https://epg.v1.mk/logo/淅川电视台.png" group-title="其他",淅川电视台
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226631/1.m3u8
+#EXTINF:-1,tvg-id="方城电视台" tvg-name="方城电视台" tvg-logo="https://epg.v1.mk/logo/方城电视台.png" group-title="其他",方城电视台
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227254/1.m3u8
+#EXTINF:-1,tvg-id="新闻综合" tvg-name="新闻综合" tvg-logo="https://epg.v1.mk/logo/新闻综合.png" group-title="其他",新闻综合
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226534/1.m3u8
+#EXTINF:-1,tvg-id="纪实科教" tvg-name="纪实科教" tvg-logo="https://epg.v1.mk/logo/纪实科教.png" group-title="其他",纪实科教
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227408/index.m3u8
+#EXTINF:-1,tvg-id="法治天地" tvg-name="法治天地" tvg-logo="https://epg.v1.mk/logo/法治天地.png" group-title="其他",法治天地
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226655/index.m3u8
+#EXTINF:-1,tvg-id="金色学堂" tvg-name="金色学堂" tvg-logo="https://epg.v1.mk/logo/金色学堂.png" group-title="其他",金色学堂
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226545/index.m3u8
+#EXTINF:-1,tvg-id="TV5MONDE STYLE HD 生活时尚" tvg-name="TV5MONDE STYLE HD 生活时尚" tvg-logo="https://epg.v1.mk/logo/TV5MONDE STYLE HD 生活时尚.png" group-title="其他",生活时尚
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226570/index.m3u8
+#EXTINF:-1,tvg-id="游戏风云" tvg-name="游戏风云" tvg-logo="https://epg.v1.mk/logo/游戏风云.png" group-title="其他",游戏风云
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226548/index.m3u8
+#EXTINF:-1,tvg-id="东方财经" tvg-name="东方财经" tvg-logo="https://epg.v1.mk/logo/东方财经.png" group-title="其他",东方财经
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226583/index.m3u8
+#EXTINF:-1,tvg-id="快乐垂钓" tvg-name="快乐垂钓" tvg-logo="https://epg.v1.mk/logo/快乐垂钓.png" group-title="其他",快乐垂钓
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226670/index.m3u8
+#EXTINF:-1,tvg-id="中国天气" tvg-name="中国天气" tvg-logo="https://epg.v1.mk/logo/中国天气.png" group-title="其他",中国天气
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226647/index.m3u8
+#EXTINF:-1,tvg-id="乐游" tvg-name="乐游" tvg-logo="https://epg.v1.mk/logo/乐游.png" group-title="其他",乐游
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226536/index.m3u8
+#EXTINF:-1,tvg-id="环球旅游" tvg-name="环球旅游" tvg-logo="https://epg.v1.mk/logo/环球旅游.png" group-title="其他",环球旅游
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226610/index.m3u8
+#EXTINF:-1,tvg-id="老故事" tvg-name="老故事" tvg-logo="https://epg.v1.mk/logo/老故事.png" group-title="其他",老故事
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226654/index.m3u8
+#EXTINF:-1,tvg-id="中学生" tvg-name="中学生" tvg-logo="https://epg.v1.mk/logo/中学生.png" group-title="其他",中学生
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226347/index.m3u8
+#EXTINF:-1,tvg-id="发现之旅" tvg-name="发现之旅" tvg-logo="https://epg.v1.mk/logo/发现之旅.png" group-title="其他",发现之旅
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226679/index.m3u8
+#EXTINF:-1,tvg-id="四海钓鱼" tvg-name="四海钓鱼" tvg-logo="https://epg.v1.mk/logo/四海钓鱼.png" group-title="其他",四海钓鱼
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226333/index.m3u8
+#EXTINF:-1,tvg-id="汽摩" tvg-name="汽摩" tvg-logo="https://epg.v1.mk/logo/汽摩.png" group-title="其他",汽摩
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226337/index.m3u8
+#EXTINF:-1,tvg-id="书画" tvg-name="书画" tvg-logo="https://epg.v1.mk/logo/书画.png" group-title="其他",书画频道
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226698/index.m3u8
+#EXTINF:-1,tvg-id="国学" tvg-name="国学" tvg-logo="https://epg.v1.mk/logo/国学.png" group-title="其他",国学频道
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226629/index.m3u8
+#EXTINF:-1,tvg-id="金鹰纪实" tvg-name="金鹰纪实" tvg-logo="https://epg.v1.mk/logo/金鹰纪实.png" group-title="其他",金鹰纪实
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226668/index.m3u8
+#EXTINF:-1,tvg-id="都市剧场" tvg-name="都市剧场" tvg-logo="https://epg.v1.mk/logo/都市剧场.png" group-title="其他",都市剧场
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226694/index.m3u8
+#EXTINF:-1,tvg-id="动漫秀场" tvg-name="动漫秀场" tvg-logo="https://epg.v1.mk/logo/动漫秀场.png" group-title="其他",动漫秀场
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226608/index.m3u8
+#EXTINF:-1,tvg-id="优漫卡通" tvg-name="优漫卡通" tvg-logo="https://epg.v1.mk/logo/优漫卡通.png" group-title="其他",优漫卡通
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226406/index.m3u8
+#EXTINF:-1,tvg-id="金鹰卡通" tvg-name="金鹰卡通" tvg-logo="https://epg.v1.mk/logo/金鹰卡通.png" group-title="其他",金鹰卡通
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226624/index.m3u8
+#EXTINF:-1,tvg-id="卡酷少儿" tvg-name="卡酷少儿" tvg-logo="https://epg.v1.mk/logo/卡酷少儿.png" group-title="其他",卡酷少儿
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226640/index..m3u8
+#EXTINF:-1,tvg-id="优优宝贝" tvg-name="优优宝贝" tvg-logo="https://epg.v1.mk/logo/优优宝贝.png" group-title="其他",优优宝贝
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226341/index.m3u8
+#EXTINF:-1,tvg-id="中国教育1台" tvg-name="中国教育1台" tvg-logo="https://epg.v1.mk/logo/中国教育1台.png" group-title="其他",中国教育1台
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227190/index.m3u8
+#EXTINF:-1,tvg-id="中国教育2台" tvg-name="中国教育2台" tvg-logo="https://epg.v1.mk/logo/中国教育2台.png" group-title="其他",中国教育2台
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227329/index.m3u8
+#EXTINF:-1,tvg-id="中国教育3台" tvg-name="中国教育3台" tvg-logo="https://epg.v1.mk/logo/中国教育3台.png" group-title="其他",中国教育3台
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227352/index.m3u8
+#EXTINF:-1,tvg-id="中国教育4台" tvg-name="中国教育4台" tvg-logo="https://epg.v1.mk/logo/中国教育4台.png" group-title="其他",中国教育4台
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227331/index.m3u8
+#EXTINF:-1,tvg-id="cgtn" tvg-name="cgtn" tvg-logo="https://epg.v1.mk/logo/cgtn.png" group-title="央视",CGTN
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226587/index.m3u8
+#EXTINF:-1,tvg-id="CGTN记录" tvg-name="CGTN记录" tvg-logo="https://epg.v1.mk/logo/CGTN记录.png" group-title="央视",CGTN记录
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227367/index.m3u8
+#EXTINF:-1,tvg-id="cgtn俄语" tvg-name="cgtn俄语" tvg-logo="https://epg.v1.mk/logo/cgtn俄语.png" group-title="央视",CGTN俄语
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227394/index.m3u8
+#EXTINF:-1,tvg-id="cgtn法语" tvg-name="cgtn法语" tvg-logo="https://epg.v1.mk/logo/cgtn法语.png" group-title="央视",CGTN法语
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227365/index.m3u8
+#EXTINF:-1,tvg-id="cgtn西班牙语" tvg-name="cgtn西班牙语" tvg-logo="https://epg.v1.mk/logo/cgtn西班牙语.png" group-title="央视",CGTN西班牙语
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227390/index.m3u8
+#EXTINF:-1,tvg-id="CGTN阿拉伯语" tvg-name="CGTN阿拉伯语" tvg-logo="https://epg.v1.mk/logo/CGTN阿拉伯语.png" group-title="央视",CGTN阿拉伯语
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227392/index.m3u8
+#EXTINF:-1,tvg-id="cgtn" tvg-name="cgtn" tvg-logo="https://epg.v1.mk/logo/cgtn.png" group-title="央视",CGTN
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226587/1.m3u8
+#EXTINF:-1,tvg-id="中国教育1台" tvg-name="中国教育1台" tvg-logo="https://epg.v1.mk/logo/中国教育1台.png" group-title="其他",中国教育1台
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226592/1.m3u8
+#EXTINF:-1,tvg-id="中国教育2台" tvg-name="中国教育2台" tvg-logo="https://epg.v1.mk/logo/中国教育2台.png" group-title="其他",中国教育2台
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227194/1.m3u8
+#EXTINF:-1,tvg-id="中国教育4台" tvg-name="中国教育4台" tvg-logo="https://epg.v1.mk/logo/中国教育4台.png" group-title="其他",中国教育4台
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227200/1.m3u8
+#EXTINF:-1,tvg-id="金鹰卡通" tvg-name="金鹰卡通" tvg-logo="https://epg.v1.mk/logo/金鹰卡通.png" group-title="其他",金鹰卡通
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226624/1.m3u8
+#EXTINF:-1,tvg-id="卡酷少儿" tvg-name="卡酷少儿" tvg-logo="https://epg.v1.mk/logo/卡酷少儿.png" group-title="其他",卡酷少儿
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226640/1.m3u8
+#EXTINF:-1,tvg-id="优漫卡通" tvg-name="优漫卡通" tvg-logo="https://epg.v1.mk/logo/优漫卡通.png" group-title="其他",优漫卡通
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226606/1.m3u8
+#EXTINF:-1,tvg-id="动漫秀场" tvg-name="动漫秀场" tvg-logo="https://epg.v1.mk/logo/动漫秀场.png" group-title="其他",动漫秀场
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226608/1.m3u8
+#EXTINF:-1,tvg-id="嘉佳卡通" tvg-name="嘉佳卡通" tvg-logo="https://epg.v1.mk/logo/嘉佳卡通.png" group-title="其他",嘉佳卡通
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226601/1.m3u8
+#EXTINF:-1,tvg-id="乐游" tvg-name="乐游" tvg-logo="https://epg.v1.mk/logo/乐游.png" group-title="其他",乐游
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226536/1.m3u8
+#EXTINF:-1,tvg-id="东方财经" tvg-name="东方财经" tvg-logo="https://epg.v1.mk/logo/东方财经.png" group-title="其他",东方财经
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226583/1.m3u8
+#EXTINF:-1,tvg-id="都市剧场" tvg-name="都市剧场" tvg-logo="https://epg.v1.mk/logo/都市剧场.png" group-title="其他",都市剧场
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226694/1.m3u8
+#EXTINF:-1,tvg-id="法治天地" tvg-name="法治天地" tvg-logo="https://epg.v1.mk/logo/法治天地.png" group-title="其他",法治天地
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226655/1.m3u8
+#EXTINF:-1,tvg-id="财富天下" tvg-name="财富天下" tvg-logo="https://epg.v1.mk/logo/财富天下.png" group-title="其他",财富天下
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226696/1.m3u8
+#EXTINF:-1,tvg-id="汽摩" tvg-name="汽摩" tvg-logo="https://epg.v1.mk/logo/汽摩.png" group-title="其他",汽摩
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226558/1.m3u8
+#EXTINF:-1,tvg-id="TV5MONDE STYLE HD 生活时尚" tvg-name="TV5MONDE STYLE HD 生活时尚" tvg-logo="https://epg.v1.mk/logo/TV5MONDE STYLE HD 生活时尚.png" group-title="其他",生活时尚
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226570/1.m3u8
+#EXTINF:-1,tvg-id="游戏风云" tvg-name="游戏风云" tvg-logo="https://epg.v1.mk/logo/游戏风云.png" group-title="其他",游戏风云
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226548/1.m3u8
+#EXTINF:-1,tvg-id="中国天气" tvg-name="中国天气" tvg-logo="https://epg.v1.mk/logo/中国天气.png" group-title="其他",中国天气
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226647/1.m3u8
+#EXTINF:-1,tvg-id="金色学堂" tvg-name="金色学堂" tvg-logo="https://epg.v1.mk/logo/金色学堂.png" group-title="其他",金色学堂
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226545/1.m3u8
+#EXTINF:-1,tvg-id="金鹰纪实" tvg-name="金鹰纪实" tvg-logo="https://epg.v1.mk/logo/金鹰纪实.png" group-title="其他",金鹰纪实
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226668/1.m3u8
+#EXTINF:-1,tvg-id="快乐垂钓" tvg-name="快乐垂钓" tvg-logo="https://epg.v1.mk/logo/快乐垂钓.png" group-title="其他",快乐垂钓
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226670/1.m3u8
+#EXTINF:-1,tvg-id="书画" tvg-name="书画" tvg-logo="https://epg.v1.mk/logo/书画.png" group-title="其他",书画频道
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226698/1.m3u8
+#EXTINF:-1,tvg-id="国学" tvg-name="国学" tvg-logo="https://epg.v1.mk/logo/国学.png" group-title="其他",国学频道
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226629/1.m3u8
+#EXTINF:-1,tvg-id="中学生" tvg-name="中学生" tvg-logo="https://epg.v1.mk/logo/中学生.png" group-title="其他",中学生
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226666/1.m3u8
+#EXTINF:-1,tvg-id="老故事" tvg-name="老故事" tvg-logo="https://epg.v1.mk/logo/老故事.png" group-title="其他",老故事
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226654/1.m3u8
+#EXTINF:-1,tvg-id="发现之旅" tvg-name="发现之旅" tvg-logo="https://epg.v1.mk/logo/发现之旅.png" group-title="其他",发现之旅
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226679/1.m3u8
+#EXTINF:-1,tvg-id="环球旅游" tvg-name="环球旅游" tvg-logo="https://epg.v1.mk/logo/环球旅游.png" group-title="其他",环球旅游
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226610/1.m3u8
